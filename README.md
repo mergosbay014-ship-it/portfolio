@@ -60,7 +60,8 @@
 - ✅ HTML
 - ✅ CSS
 - ✅ Bootstrap
-- 🔄 Tilda (yakunlanmoqda)
+- ✅ Tilda
+- ✅ Git
 
 ---
 
