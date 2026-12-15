@@ -22,7 +22,7 @@
 - 🎂 **16** yoshdaman
 - 📍 **Yangiqo'rg'on**da yashayman
 - 💻 Dasturlash kursida o'qiyapman
-- 🧩 Hozir **Tilda** modulini yakunlayapman
+- 🧩 Hozir **Git** modulini yakunlayapman
 - 🎯 Maqsadim: professional dasturchi bo'lish
 
 ---
@@ -41,7 +41,7 @@
 | <img src="https://skillicons.dev/icons?i=html" width="24" /> **HTML** | Sahifa tuzilmasi, formalar, havolalar va rasmlar bilan ishlash |
 | <img src="https://skillicons.dev/icons?i=css" width="24" /> **CSS** | Ranglar, joylashuv va sayt dizaynini sozlash |
 | <img src="https://skillicons.dev/icons?i=bootstrap" width="24" /> **Bootstrap** | Tayyor komponentlar bilan tez va chiroyli sahifa yasash |
-| 🧩 **Tilda** | Katalog, forma va bo'limlardan iborat to'liq saytlar yaratish |
+| 🧩 **git** | Katalog, forma va bo'limlardan iborat to'liq saytlar yaratish |
 
 ---
 
