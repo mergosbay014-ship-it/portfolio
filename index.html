@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <meta property="og:title" content="My Portfolio">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="brand" href="#top">
+      <img src="avatar.svg" alt="Davronbek" width="40" height="40">
+      <span>Davronbek Portfolio</span>
+    </a>
+    <nav class="nav" aria-label="Asosiy menyu">
+      <a href="#modules">Modullarim</a>
+      <a href="#projects">Loyihalarim</a>
+      <a href="#signup">Ro'yxatdan o'tish</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Salom, mening ismim Davronbek!</h1>
+        <p>Men dasturlash kursida o'qiyman. Kelajakda dasturchi bo'laman!</p>
+        <a class="btn" href="#about">Men haqimda</a>
+      </div>
+      <img class="hero-img" src="hero.svg" alt="Davronbek portfolio rasmi" width="504" height="504">
+    </section>
+
+    <section class="section about" id="about">
+      <h2>Men haqimda:</h2>
+      <p>Mening ismim <strong>Davronbek</strong>, yoshim <strong>16</strong> da. Yashash joyim Yangiqo'rg'on. Men dasturchiman va hozirda Tilda modulini yakunlayapman!</p>
+    </section>
+
+    <section class="section modules" id="modules">
+      <h2>Men tugatgan modullar!</h2>
+      <ul class="skills">
+        <li>Bootstrap</li>
+        <li>Tilda</li>
+        <li>CSS</li>
+        <li>HTML</li>
+      </ul>
+    </section>
+
+    <section class="section projects" id="projects">
+      <h2>Mening projectlarim!</h2>
+      <p class="lead">Men Tildada qilgan loyihalarim</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Uzum Market</h3>
+          <p>Uzum market savdo do'koni loyiham juda chiroyli ko'rinishda. Agar ko'rmoqchi bo'lsangiz, ko'rish tugmasini bosing!</p>
+          <a class="btn" href="https://all-site.tilda.ws/page430746703.html">Ko'rish</a>
+        </article>
+
+        <article class="card">
+          <h3>FastFood</h3>
+          <p>Onlayn taom buyurtma qilish sayti: lavash, burgerlar bor. Kirib ko'rishingiz mumkin!</p>
+          <a class="btn" href="https://phone-usual-beetle.tilda.ws/page414207803.html">Ko'rish</a>
+        </article>
+
+        <article class="card">
+          <h3>Kino</h3>
+          <p>Bu loyiham Marvel kinolari uchun qilingan. Kinolarni ko'rish uchun yaratilgan loyiha, hoziroq kirib ko'ring!</p>
+          <a class="btn" href="https://phone-usual-beetle.tilda.ws/page401691603.html">Ko'rish</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section signup" id="signup">
+      <div class="signup-box">
+        <div class="signup-info">
+          <h2>Hoziroq platformamizdan ro'yxatdan o'tib oling!</h2>
+          <p>Ro'yxatdan o'tish uchun sizdan <strong>e-mail pochtangiz</strong>, <strong>ismingiz</strong> va <strong>telefon raqamingiz</strong> kerak bo'ladi.</p>
+          <img src="signup.svg" alt="" width="220" height="220" loading="lazy">
+        </div>
+
+        <form class="form" action="#" method="post">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="example@gmail.com" required>
+
+          <label for="name">Ismingiz</label>
+          <input id="name" name="name" type="text" placeholder="Ismingizni yozing" required>
+
+          <label for="phone">Telefon raqamingiz</label>
+          <input id="phone" name="phone" type="tel" placeholder="+998 90 123 45 67" required>
+
+          <button class="btn" type="submit">Ro'yxatdan o'tish</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© Hamma o'rgangan bilimlarimni bir joyga yig'ib shu loyihani yaratdim.</p>
+    <a href="https://t.me/davronbek_winn" title="Loyiha yaratuvchisi">Telegram: @davronbek_winn</a>
+    <small>@ 2026</small>
+  </footer>
+
+</body>
+</html>
