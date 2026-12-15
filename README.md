@@ -41,7 +41,7 @@
 | <img src="https://skillicons.dev/icons?i=html" width="24" /> **HTML** | Sahifa tuzilmasi, formalar, havolalar va rasmlar bilan ishlash |
 | <img src="https://skillicons.dev/icons?i=css" width="24" /> **CSS** | Ranglar, joylashuv va sayt dizaynini sozlash |
 | <img src="https://skillicons.dev/icons?i=bootstrap" width="24" /> **Bootstrap** | Tayyor komponentlar bilan tez va chiroyli sahifa yasash |
-| 🧩 **git** | Katalog, forma va bo'limlardan iborat to'liq saytlar yaratish |
+| 🧩 **git** | xotira va dostlar bilan birgalikda kod yozish |
 
 ---
 
